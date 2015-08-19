@@ -11,11 +11,18 @@ Welcome to the react-native-tableview wiki!
 **TableView children structure**
 ```
 <TableView.Section ..section params... >
-   <TableView.Item ..cell params.. >Item1</TableView.Item>
-   <TableView.Item ..cell params.. >Item2</TableView.Item>
-   <TableView.Item ..cell params.. >Item3</TableView.Item>
-   <TableView.Item ..cell params.. >Item4</TableView.Item>
+   <TableView.Item ..cell attributes.. >Item1</TableView.Item>
+   <TableView.Item ..cell attributes.. >Item2</TableView.Item>
+   <TableView.Item ..cell attributes.. >Item3</TableView.Item>
+   <TableView.Item ..cell attributes.. >Item4</TableView.Item>
 </TableView.Section>
 ```
 
+**TableView.Section attributes:
+* label - text for section header
 
+**TableView.Item attributes:
+* label - text for cell text label
+* detail - text for cell detail label
+* value - value for cell
+* selected - bool value indicated that cell should be 'marked' with checkmark (i.e. selected)
